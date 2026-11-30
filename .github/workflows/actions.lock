@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
-        - 'coursier/cache-action@v9.0.1'
+        - 'coursier/cache-action@v6'
         - 'sbt/setup-sbt@v1.5.15'
 dependencies:
     'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9':
@@ -56,9 +56,9 @@ dependencies:
         repo_id: 941189561
         uses:
             - 'carabiner-dev/actions@2fec8bd8e1dcfdea26080648070b4827f1fa0584'
-    'coursier/cache-action@v9.0.1':
-        ref: 'v9.0.1'
-        commit: 'sha1-ee0650f98295f27a505e4bfd284c9bfaa913a465'
+    'coursier/cache-action@v6':
+        ref: 'v6'
+        commit: 'sha1-4e2615869d13561d626ed48655e1a39e5b192b3c'
         owner_id: 24917177
         repo_id: 287573200
     'sbt/setup-sbt@v1.5.15':
