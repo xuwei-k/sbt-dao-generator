@@ -22,7 +22,7 @@ jobs:
         - java: 25
           os: ubuntu-latest
     steps:
-    - uses: actions/checkout@v7.0.1
+    - uses: actions/checkout@v2
     - run: gh extension install github/gh-actions-lock
     - run: gh actions-lock --verify
       env:
